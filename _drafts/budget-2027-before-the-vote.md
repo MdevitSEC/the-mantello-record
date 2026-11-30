@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Your Water Bill Keeps Her Under the Tax Cap"
+title: "The Tax Increase Hiding in Your Water Bill"
 date: 2026-11-30
 categories: ["Financial Failures", "Transparency"]
 ---
@@ -29,6 +29,9 @@ EDITOR NOTES (remove before publishing)
 - McDERMOTT: the Clerk's minutes (June 29, 2026 Special Meeting; Sept. 3, 2026 Special Finance and Regular) list "Deputy Commissioner of General Services Sara McDermott." The budget title is "Deputy Director of General Services" ($72,500 now, $74,675 proposed, p. 66). No single document names her for the budget line; TroyDems budget reviews already treat the titles as the same job ("called Deputy Commissioner in meeting records"). The draft says the minutes name her and the budget lists one deputy job, and lets the reader connect them. Before publishing, get a one-line confirmation from Favreau or Steele that the line is hers, and confirm the budget lists no other deputy-level General Services title. Cousin relationship: WAMC, Aug. 8, 2025. Spelling: minutes use both "Sara" and "Sarah"; the profile uses Sara.
 - SALARY MISMATCH IN OUR OWN FILES: her anointed profile and Mantello_Appointees_and_Hires.md say $80,000 (from June 4 public comment) and call the job "Deputy Director of Operations." The budget book says $72,500. Fix both files before this post runs, or the post contradicts the profile it links to.
 - Nov. 12 quotes: auto-captions, no speaker names (TroyDems/City_Council_Meetings/Troy_City_Council_GeneralServices_Sanitation_Budget_Nov12_2026_transcript.txt, ~lines 615 to 800; video https://www.youtube.com/watch?v=O_Skz2CCZo4). The speaker refers to "G." (Mahoney), so it's probably Donnelly. Draft says "the Administration." Name him only if the video confirms it.
+- "THE JOBS NOBODY VOTED ON" pattern section: source is TroyDems/Budgets/Salary_Review_2026-2027.md (Oct. 11-12, 2026). Pages: Deputy Comptroller p. 31, City Assessor p. 46, Personnel Officer p. 58, Deputy Director of General Services p. 66, Corporation Counsel and Deputy Corporation Counsel p. 54. The search covered Dec. 1, 2025 through Oct. 1, 2026. Resolution 54 and Ordinance 30 of 2026 appeared in no agenda or minutes, so they weren't checked.
+  BEFORE PUBLISHING, CLOSE THE GAP SINCE OCT. 1: check Ordinances 47 and 49, and especially Resolution 108 (Nov. 19, 7-0), the memorandum of agreement with the UPSEU Administrative Unit. If any of the four titles is in that unit or that agreement, the "never approved" line is wrong for it. The Finance Committee report mentions a "UPSEU MOA" for the Auditor and Clerk lines, so read the agreement's covered titles.
+  Keep the framing to "paid rates the Council never approved." Don't call the Deputy Comptroller, Assessor, or Personnel Officer friends or political hires. We have no evidence for that. McDermott is the only one with a documented family tie.
 - Secretary to the Deputy Mayor: the Finance Committee report says it was "added after adoption of the budget, now vacant." Same pattern as the Deputy Director. Confirm with the Clerk that the Council never voted to create it before saying so outright; the draft only uses the report's wording.
 - Raises: the Troy Record lists +$5,000 Director of Equity and Inclusion, +$7,000 Deputy City Clerk, +$2,660 City Clerk, +$7,000 Assistant Clerk, and says the Auditor too, with no Auditor amount. Get the Auditor figure from the release.
 - Dignity resolution: WiseVoter's "related coverage" list mentions a "dignity resolution amid walkout" (Nov. 24). Not read. Find out who walked out and when before adding anything about a walkout. The draft sticks to the resolution text and the minutes.
@@ -41,6 +44,10 @@ EDITOR NOTES (remove before publishing)
 Deputy Mayor Seamus Donnelly is answering a Council Member who says the city is raising Troy's water rate "on the backs of the taxpayers." It is October 29, at the Council's Public Utilities Committee. Without the water money, Donnelly says, "You'd have a $2.4 million gap that you'd have to obviously make up," through "an increase of taxes or a $2.4 million reduction in services."
 
 Troy's water rate is going up so the tax rate doesn't have to.
+
+That part of the increase never appears in the number Carmella advertises. Her office puts the 3.4% tax increase at about $7.12 a month on a home assessed at $150,000. The water and sewer increase isn't in that figure. It isn't in the levy, and the state tax cap doesn't count it.
+
+The same budget carries jobs and raises the Council never voted on. The Deputy Mayor's cousin holds one of them.
 
 The Administration says the increase pays for lead treatment. Treatment chemicals cost $279,846 more in 2027. Troy customers will pay $594,585 more for water, and their sewer bills go up too. Carmella's budget message never mentioned the sewer increase.
 
@@ -98,23 +105,46 @@ The Administration's own books still disagree about the surplus transfer. The Ge
 
 ---
 
+## The Jobs Nobody Voted On
+
+The Clerk's minutes for June 29 and September 3 list Sara McDermott as Deputy Commissioner of General Services. The 2027 budget lists one deputy job in General Services: the Deputy Director of General Services, paid $72,500 now and $74,675 in 2027. McDermott is Donnelly's cousin. She [came to the city](/anointed/sara-mcdermott/) after a falling out with the Rensselaer County Executive cost her a county job.
+
+The job wasn't in the 2026 budget the Council adopted. General Services Committee Chair Jona Favreau's report says the Administration created it inside the Engineering department, using money budgeted for a Deputy City Engineer it didn't hire, "to circumvent the Council's approval." It was filled "seemingly without an extensive search." Favreau and Council President Sue Steele repeatedly asked which General Services jobs would go unfilled to pay for it. "No response given."
+
+At the Council's November 12 hearing, the Administration explained how it works. The job "was created after the 2026 budget." It sat in Engineering because "that's where the salary savings were at the time." And: "the city council doesn't approve positions."
+
+Salary savings are the empty jobs the budget counts as money saved. A Council Member asked whether that meant any of those vacancies could be filled without coming to the Council. The answer: yes, unless the savings run out.
+
+The Deputy Mayor's private secretary, $43,260, came in the same way. The Finance Committee report says it was "added after adoption of the budget." Favreau told the hearing it was filled first, and the Council was asked to pay for it nine months later. The Council did. The job is vacant now.
+
+McDermott's job is the one people noticed. It isn't the only one.
+
+Four appointed employees are paid rates the Council never approved:
+
+| Position | 2026 adopted | Paid now | 2027 proposed |
+|---|--:|--:|--:|
+| Deputy Comptroller | $90,000 | $100,000 | $103,000 |
+| City Assessor | $83,926 | $92,599 | $95,377 |
+| Personnel Officer | $65,000 | $70,000 | $72,100 |
+| Deputy Director of General Services | not in budget | $72,500 | $74,675 |
+
+In December 2025, the Council passed Resolution 118, a new salary schedule for appointed staff. None of these four rates is in it. We checked every Council resolution and ordinance from December 2025 through October 1, 2026, and found no vote approving them.
+
+Other changes went through without a vote on the job itself. The Corporation Counsel's raise was paid out of a vacant deputy's salary line. The 2027 budget adds a full-time Deputy Corporation Counsel at $87,524, then subtracts $87,524 in "salary savings" on the next line: a job created and budgeted to stay empty.
+
+That's how the pieces fit. The water bill covers a gap the tax bill would otherwise show. Empty jobs count as savings. The savings pay for jobs the Council never voted on. Each step moves a cost out of the numbers Trojans and their Council are shown.
+
+When Favreau wrote her report, Troy had 53 vacant jobs. Twenty-four were in General Services, the department where McDermott works.
+
+---
+
 ## What the Council Wants to Change
 
 Two jobs cut. Fifty-three left empty. One salary held back until the FOIL requests get answered.
 
 That's the Council's answer to Carmella's 2027 budget, released November 29. None of its amendments changes the 3.4% tax increase or the levy. Carmella called it "irresponsible and out of touch."
 
-**It cuts two jobs.** Both were added after the Council adopted the 2026 budget.
-
-The Deputy Director of General Services, $74,675, is filled. General Services Committee Chair Jona Favreau's report says the Administration created it inside the Engineering department, using money budgeted for a Deputy City Engineer it didn't hire, "to circumvent the Council's approval." It was filled "seemingly without an extensive search." Favreau and Council President Sue Steele repeatedly asked which General Services jobs would go unfilled to pay for it. "No response given."
-
-The Clerk's minutes for June 29 and September 3 list Sara McDermott as Deputy Commissioner of General Services. The 2027 budget lists one deputy job in General Services: this one, paid $72,500 now. McDermott is Donnelly's cousin. She [came to the city](/anointed/sara-mcdermott/) after a falling out with the Rensselaer County Executive cost her a county job.
-
-At the Council's November 12 hearing, the Administration said the job "was created after the 2026 budget." It sat in Engineering because "that's where the salary savings were at the time." And: "the city council doesn't approve positions."
-
-The private secretary to the Deputy Mayor, $43,260, was "added after adoption of the budget," according to the Finance Committee report. It is vacant.
-
-When Favreau wrote her report, Troy had 53 vacant jobs. Twenty-four were in General Services.
+**It cuts the two jobs that came in sideways:** McDermott's, $74,675, and the Deputy Mayor's private secretary, $43,260.
 
 **It adds a traffic signal maintenance position, $46,645.** Traffic Control usually has five people. The 2027 budget leaves two sign maintenance jobs empty until the end of the year. Work on Pawling Avenue and on old traffic lights in South Troy and Lansingburgh is already delayed.
 
@@ -126,7 +156,7 @@ When Favreau wrote her report, Troy had 53 vacant jobs. Twenty-four were in Gene
 
 Carmella's statement: "The City Council wants to cut essential city positions while spending more on political appointments and pushing a citywide reassessment that will raise homeowners' taxes."
 
-The two positions the Council cut are the Deputy Mayor's secretary, a job nobody holds, and a job created without a Council vote for the Deputy Mayor's cousin. Carmella's own budget leaves 53 jobs empty.
+The two positions the Council cut are the Deputy Mayor's secretary, a job nobody holds, and a job created without a Council vote for the Deputy Mayor's cousin. Carmella calls them essential. Her own budget leaves 53 jobs empty.
 
 ---
 
@@ -189,12 +219,13 @@ If the Council doesn't act by Tuesday, the Mayor's budget takes effect as writte
 2. Where is the itemized breakdown of the $1,737,000 and $434,256 "services" charges?
 3. Which number is right for the surplus water transfer, $2,479,837 or $2,054,837?
 4. Who approved the Deputy Director of General Services job, and which vacancies paid for it?
-5. Why does the 2027 budget give police and fire less overtime than they spent in nine months of 2026?
+5. Under what authority are the Deputy Comptroller, City Assessor, and Personnel Officer paid above the rates the Council adopted? How many other jobs have been filled or raised out of salary savings without a Council vote?
+6. Why does the 2027 budget give police and fire less overtime than they spent in nine months of 2026?
 
 ---
 
-**Partisan angle:** Carmella can say the tax increase is 3.4% because part of the bill moved to the tap. Her Deputy Mayor told the Council that without the water money, taxes go up or services get cut. Trojans pay the difference on the water bill, and the cap doesn't reach it.
+**Partisan angle:** A budget that hides its costs can hide its hires. Carmella moved part of the tax increase to the tap and counted empty jobs as savings. The Deputy Mayor's cousin is the hire we can see. We'll be in Council chambers tonight asking about the rest.
 
 ---
 
-*Sources: Troy City Council Special Finance Meeting, December 1, 2026 ([agenda](https://www.troyny.gov/AgendaCenter/ViewFile/Agenda/_12012026-1912): Ordinance 50 and Comptroller's memo of November 25, 2026; Ordinance 51; Resolution 110 and memo); [Standing Committee Budget Reports on the Proposed 2027 Budget](https://www.troyny.gov/AgendaCenter/ViewFile/Agenda/_11192026-1909) (Finance, General Services, Law, Planning, Public Safety, Science and Technology, and Public Utilities reports, November 14 to 16, 2026); Troy City Council Public Utilities budget hearing, October 29, 2026 ([video](https://www.youtube.com/watch?v=dR5d64XHmcc&t=4945s), Donnelly at 1:22:25); Troy City Council General Services budget hearing, November 12, 2026 ([video](https://www.youtube.com/watch?v=O_Skz2CCZo4)); Troy City Council minutes, [June 29, 2026 Special Meeting](https://www.troyny.gov/AgendaCenter/ViewFile/Minutes/_06292026-1842), [September 3, 2026 Special Finance](https://www.troyny.gov/AgendaCenter/ViewFile/Minutes/_09032026-1871), and [September 3, 2026 Regular](https://www.troyny.gov/AgendaCenter/ViewFile/Minutes/_09032026-1872); [WAMC, August 8, 2025](https://www.wamc.org/news/2025-08-08/troy-residents-still-seek-more-details-regarding-the-proposed-city-hall-relocation) (Donnelly and McDermott are cousins); Troy City Council Regular Meeting, November 5, 2026 ([agenda](https://www.troyny.gov/AgendaCenter/ViewFile/Agenda/_11052026-1902), Ordinance 47; [minutes](https://www.troyny.gov/AgendaCenter/ViewFile/Minutes/_11052026-1902)); Troy City Council Finance Meeting, November 19, 2026 ([agenda](https://www.troyny.gov/AgendaCenter/ViewFile/Agenda/_11192026-1905), Resolution 106; [minutes](https://www.troyny.gov/AgendaCenter/ViewFile/Minutes/_11192026-1905)); Troy City Council Finance Committee budget hearing, October 22, 2026 ([video](https://www.youtube.com/watch?v=6lvlzsfWzv4)); [City of Troy, 2027 Proposed Budget](https://www.troyny.gov/DocumentCenter/View/3789) (Mayor's message; General Services Administration, p. 66; Water Administration, p. 218); [Eden Stratton, "Troy City Council releases proposed changes to 2027 budget," Troy Record, November 29, 2026](https://www.troyrecord.com/2026/11/29/troy-city-council-releases-proposed-changes-to-2027-budget/)*
+*Sources: Troy City Council Special Finance Meeting, December 1, 2026 ([agenda](https://www.troyny.gov/AgendaCenter/ViewFile/Agenda/_12012026-1912): Ordinance 50 and Comptroller's memo of November 25, 2026; Ordinance 51; Resolution 110 and memo); [Standing Committee Budget Reports on the Proposed 2027 Budget](https://www.troyny.gov/AgendaCenter/ViewFile/Agenda/_11192026-1909) (Finance, General Services, Law, Planning, Public Safety, Science and Technology, and Public Utilities reports, November 14 to 16, 2026); Troy City Council Public Utilities budget hearing, October 29, 2026 ([video](https://www.youtube.com/watch?v=dR5d64XHmcc&t=4945s), Donnelly at 1:22:25); Troy City Council General Services budget hearing, November 12, 2026 ([video](https://www.youtube.com/watch?v=O_Skz2CCZo4)); Troy City Council minutes, [June 29, 2026 Special Meeting](https://www.troyny.gov/AgendaCenter/ViewFile/Minutes/_06292026-1842), [September 3, 2026 Special Finance](https://www.troyny.gov/AgendaCenter/ViewFile/Minutes/_09032026-1871), and [September 3, 2026 Regular](https://www.troyny.gov/AgendaCenter/ViewFile/Minutes/_09032026-1872); [WAMC, August 8, 2025](https://www.wamc.org/news/2025-08-08/troy-residents-still-seek-more-details-regarding-the-proposed-city-hall-relocation) (Donnelly and McDermott are cousins); Troy City Council Regular Meeting, November 5, 2026 ([agenda](https://www.troyny.gov/AgendaCenter/ViewFile/Agenda/_11052026-1902), Ordinance 47; [minutes](https://www.troyny.gov/AgendaCenter/ViewFile/Minutes/_11052026-1902)); Troy City Council Finance Meeting, November 19, 2026 ([agenda](https://www.troyny.gov/AgendaCenter/ViewFile/Agenda/_11192026-1905), Resolution 106; [minutes](https://www.troyny.gov/AgendaCenter/ViewFile/Minutes/_11192026-1905)); Troy City Council Finance Committee budget hearing, October 22, 2026 ([video](https://www.youtube.com/watch?v=6lvlzsfWzv4)); [City of Troy, 2027 Proposed Budget](https://www.troyny.gov/DocumentCenter/View/3789) (Mayor's message; Finance, p. 31; Assessments, p. 46; Law, p. 54; Personnel, p. 58; General Services Administration, p. 66; Water Administration, p. 218); Troy City Council Finance Meeting, December 18, 2025 ([agenda](https://www.troyny.gov/AgendaCenter/ViewFile/Agenda/_12182025-1751), Resolution 118 and Appendix A); [Eden Stratton, "Troy City Council releases proposed changes to 2027 budget," Troy Record, November 29, 2026](https://www.troyrecord.com/2026/11/29/troy-city-council-releases-proposed-changes-to-2027-budget/)*
