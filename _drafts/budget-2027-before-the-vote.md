@@ -20,7 +20,7 @@ EDITOR NOTES (remove before publishing)
 - Hearing: Troy Record (Eden Stratton, Nov. 29) says Monday, Nov. 30, 6 p.m., in the City Council chambers; vote Tuesday, Dec. 1, 6 p.m. No Nov. 30 notice was in the Agenda Center listing on Nov. 29. ADD Zoom details if the Clerk posts them.
 - The Dec. 1 Special Finance notice says "Thursday, December 1st." Dec. 1, 2026 is a Tuesday. The draft uses Tuesday.
 - $5.36M / $1.59M (question-and-answer section) are sums of the four lines in the transfer table. 2026 column is DERIVED: 2027 figure minus the Committee report's stated increase. Different from the old draft's $6.23M / $1.86M, which counted the Garbage Fund and used the General Fund revenue page (p. 14). Keep them separate.
-- SAME REPORT, SAME RISK: "The Breakdown That Never Came" and "Answers That Didn't Come" say DONNELLY agreed on Oct. 29 to send the itemized breakdowns. That attribution also comes only from the Public Utilities Committee report, which got the tax-cap speaker wrong. Confirm on the video who agreed to send them. If it wasn't Donnelly, change it to "the Administration" in both places.
+- RESOLVED (Nov. 29, editor): both spots now say "the Administration" promised the breakdowns; who said it doesn't matter. Editor is confident the Deputy Director line is McDermott's job; wording stays as minutes plus budget. Original note: "The Breakdown That Never Came" and "Answers That Didn't Come" say DONNELLY agreed on Oct. 29 to send the itemized breakdowns. That attribution also comes only from the Public Utilities Committee report, which got the tax-cap speaker wrong. Confirm on the video who agreed to send them. If it wasn't Donnelly, change it to "the Administration" in both places.
 - $2.17M (dated sequence) = $1,737,000 + $434,256, the two "services" charges the Committee asked to see itemized.
 - $13.91 vs $5.43 do NOT use the same household. $5.43 / $0.50 = 10,860 gallons a quarter. $13.91 / ($0.50 water + $0.30 sewer) = about 17,400 gallons. The draft says so. Ask McNeff what usage each figure assumes and update.
 - Sewer: Ord. 50 strikes "75%" and inserts "78.59%," but the current sewer rate it lists, $3.968, is already about 80.5% of $4.93. Check Ordinance 65 (Dec. 1, 2025) for the ratio actually in effect. The draft only uses the dollar rates ($3.97 to $4.27), which the Ordinance and the Committee report agree on.
@@ -104,7 +104,7 @@ Troy's water also serves Menands, Brunswick, Rensselaer, East Greenbush, North G
 
 ## The Breakdown That Never Came
 
-October 29: Donnelly promises the Council an itemized breakdown of $2.17 million in water and sewer "services" charges. November 15: the Committee is still waiting. Tuesday: the Council votes on the budget anyway.
+October 29: the Administration promises the Council an itemized breakdown of $2.17 million in water and sewer "services" charges. November 15: the Committee is still waiting. Tuesday: the Council votes on the budget anyway.
 
 The "services" charge is supposed to cover work City Hall does for the water and sewer systems, such as payroll. The Water Fund's charge rises $716,170 in one year. The Sewer Fund's more than doubles. The Committee's report says the increases "dwarf the personnel costs of all payroll staff."
 
@@ -202,7 +202,7 @@ Police Chief Dan DeWolf told the Public Safety Committee that new officers shoul
 
 ## Answers That Didn't Come
 
-- **Water and sewer charges:** the itemized breakdowns Donnelly agreed to send on October 29 hadn't arrived by November 15.
+- **Water and sewer charges:** the itemized breakdowns the Administration agreed to send on October 29 hadn't arrived by November 15, and none has been made public.
 - **Technology:** the Administration sent the Science and Technology Committee's requested data at 4:56 p.m. on Friday, November 13. The Committee had asked "no less than 6 times in writing and verbally" since October 22.
 - **Corporation Counsel:** Law Committee Chair Katie Spain-McLaren asked the acting Corporation Counsel and the Mayor why he has never been appointed to the job. The report records "no real response."
 - **Sewer ordinances:** in May, the Council unanimously passed Ordinances 7 and 8 on sewer rents. Carmella signed both. Neither has been put into effect, and the Administration offered no explanation.
