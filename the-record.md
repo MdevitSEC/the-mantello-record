@@ -12,6 +12,12 @@ Mayor Carmella Mantello (R) has served as Troy's mayor since January 2024. She p
 
 ## 2026
 
+### [November 29, 2026 — The Tax Increase Hiding in Your Water Bill](/2026/11/29/tax-increase-hiding-in-your-water-bill/)
+
+Carmella advertises her 2027 tax increase as 3.4%. The rest is on the water bill. The rate ordinance before the Council raises both water and sewer rates, and her Comptroller puts the cost at about $13.91 a quarter for a family of four. Her budget message mentioned only the water increase, at $5.43. The Water and Sewer Funds would send the General Fund $5.36 million, $1.59 million more than this year. Deputy Mayor Seamus Donnelly told the Council that without that money, the city faces "an increase of taxes or a $2.4 million reduction in services." The same budget pays three appointed employees at rates the Council never approved. One is a Deputy Director of General Services job created without a Council vote. The Clerk's minutes list the Deputy Mayor's cousin, Sara McDermott, in that post.
+
+---
+
 ### [October 30, 2026 — The Savings Ran Out. The Bill Didn't.](/2026/10/30/savings-ran-out/)
 
 Carmella held down the 2026 tax rate by paying $2 million of Troy's debt bill out of the city's debt reserve. Her 2027 budget plans to take another $947,883 from a reserve that will have about $844,000 left. After that, the full debt payment falls on property taxes. Since the 2026 budget was adopted, the city has drawn $2.15 million from General Fund savings, and the 2027 sales tax estimate sits 6.2% above what Troy collected in 2025. When the City Auditor asked how much of the city's savings can be spent, the Administration wouldn't say. The outside auditors did: $10.1 million.

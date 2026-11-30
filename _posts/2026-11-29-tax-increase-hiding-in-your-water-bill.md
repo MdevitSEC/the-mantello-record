@@ -1,50 +1,10 @@
 ---
 layout: post
 title: "The Tax Increase Hiding in Your Water Bill"
-date: 2026-11-30
+date: 2026-11-29
 categories: ["Financial Failures", "Transparency"]
 ---
 
-<!--
-EDITOR NOTES (remove before publishing)
-- Combined pre-vote post. Long by design. Replaces the stale water draft (budget-2027-3-water-bill-pays-for-city-hall.md), which said the Mayor proposed no sewer increase and no rate ordinance had come to the Council. Ordinance 50 is now on the Dec. 1 agenda. Keep the old draft for its page-number notes; don't publish both.
-- Publish Monday morning, Nov. 30, before the 6 p.m. final public hearing.
-- Structure: Donnelly quote lede, then four more ledes used as section openers: question and answer ("Two Increases, One Mentioned"), dated sequence ("The Breakdown That Never Came"), fragment counter ("What the Council Wants to Change"), FOIL hold ("The Salary on Hold"), overtime stat alone (inside "What Nobody Proposed to Change").
-- LEDE: WATCH THE VIDEO, 1:22:30 to 1:23:30 (https://www.youtube.com/watch?v=dR5d64XHmcc&t=4950s), and confirm who says each line. The auto-captions (TroyDems/City_Council_Meetings/Troy_City_Council_Committee_BudgetHearings_Oct29_2026_transcript.txt, ~lines 1735 to 1775) have no speaker names. As captioned:
-  1. Administration, probably Donnelly (1:22:36): "You'd have a $2.4 million gap that you'd have to obviously make up if that did not happen, which would result in an increase of taxes or a $2.4 million reduction in services."
-  2. New speaker, phrased as a question, probably a Council Member (1:22:54): "then the increase in the water rate is is allowing us to stay under a tax cap and move it from the water fund to the general fund. ... is that basically what we're doing?"
-  3. Administration, probably Donnelly: "Are we advocating to break the tax cap?"
-  4. Shortly after, a speaker says "As the Deputy Mayor said," which points to Donnelly as the answering voice.
-  The Public Utilities Committee report credits line 2 to the Deputy Mayor. The captions suggest that's wrong, so the draft no longer puts "stay under the tax cap" in his mouth.
-  UPDATE (Nov. 29, editor watched the video): Donnelly does NOT say the quoted lines. He DOES say the Administration is raising the water rate so it doesn't have to raise the tax rate. Editor confirmed Donnelly speaks at 1:22:25 to 1:22:44 (https://www.youtube.com/watch?v=dR5d64XHmcc&t=4945s). That is caption line 1 above, the "$2.4 million gap" passage. Full caption, stutters removed ("their their," "a a," "of of"): "Just to be clear to that point, council member, their taxes would ultimately go up on the other end if that wasn't part of it. You'd have a $2.4 million gap that you'd have to obviously make up if that did not happen, which would result in an increase of taxes or a $2.4 million reduction in services." The lede quotes it. Council Member's line: "It seems as if we're raising it on the backs of the taxpayers who are now going to pay a higher water rate." Name that Council Member if the video shows who. "Are we advocating to break the tax cap?" is dropped until its speaker is confirmed. Candidate caption lines, speaker unknown: "if you decrease a revenue or if you increase an expense, you're increasing fees or increasing taxes" and "our dream world would be get every budget ask ... and not raise taxes or fees ever."
-- Hearing: Troy Record (Eden Stratton, Nov. 29) says Monday, Nov. 30, 6 p.m., in the City Council chambers; vote Tuesday, Dec. 1, 6 p.m. No Nov. 30 notice was in the Agenda Center listing on Nov. 29. ADD Zoom details if the Clerk posts them.
-- The Dec. 1 Special Finance notice says "Thursday, December 1st." Dec. 1, 2026 is a Tuesday. The draft uses Tuesday.
-- $5.36M / $1.59M (question-and-answer section) are sums of the four lines in the transfer table. 2026 column is DERIVED: 2027 figure minus the Committee report's stated increase. Different from the old draft's $6.23M / $1.86M, which counted the Garbage Fund and used the General Fund revenue page (p. 14). Keep them separate.
-- RESOLVED (Nov. 29, editor): both spots now say "the Administration" promised the breakdowns; who said it doesn't matter. Editor is confident the Deputy Director line is McDermott's job; wording stays as minutes plus budget. Original note: "The Breakdown That Never Came" and "Answers That Didn't Come" say DONNELLY agreed on Oct. 29 to send the itemized breakdowns. That attribution also comes only from the Public Utilities Committee report, which got the tax-cap speaker wrong. Confirm on the video who agreed to send them. If it wasn't Donnelly, change it to "the Administration" in both places.
-- $2.17M (dated sequence) = $1,737,000 + $434,256, the two "services" charges the Committee asked to see itemized.
-- $13.91 vs $5.43 do NOT use the same household. $5.43 / $0.50 = 10,860 gallons a quarter. $13.91 / ($0.50 water + $0.30 sewer) = about 17,400 gallons. The draft says so. Ask McNeff what usage each figure assumes and update.
-- Sewer: Ord. 50 strikes "75%" and inserts "78.59%," but the current sewer rate it lists, $3.968, is already about 80.5% of $4.93. Check Ordinance 65 (Dec. 1, 2025) for the ratio actually in effect. The draft only uses the dollar rates ($3.97 to $4.27), which the Ordinance and the Committee report agree on.
-- Water Fund surplus transfer: the Committee report and the General Fund side use $2,479,837. The Water Fund side (p. 218) budgets $2,054,837. McNeff called it "another upload issue" on Oct. 22. Draft uses $2,479,837 and says the two sides disagree.
-- Amendments are PROPOSED. Source is the Troy Record story (Eden Stratton, Nov. 29), which quotes a Council press release. Get the release itself and link it if posted. If the Council adopts different amendments Tuesday, this post is still accurate as a pre-vote post; post 6 covers what passed.
-- McDERMOTT: the Clerk's minutes (June 29, 2026 Special Meeting; Sept. 3, 2026 Special Finance and Regular) list "Deputy Commissioner of General Services Sara McDermott." The budget title is "Deputy Director of General Services" ($72,500 now, $74,675 proposed, p. 66). No single document names her for the budget line; TroyDems budget reviews already treat the titles as the same job ("called Deputy Commissioner in meeting records"). The draft says the minutes name her and the budget lists one deputy job, and lets the reader connect them. Before publishing, get a one-line confirmation from Favreau or Steele that the line is hers, and confirm the budget lists no other deputy-level General Services title. Cousin relationship: WAMC, Aug. 8, 2025. Spelling: minutes use both "Sara" and "Sarah"; the profile uses Sara.
-- SALARY MISMATCH IN OUR OWN FILES: her anointed profile and Mantello_Appointees_and_Hires.md say $80,000 (from June 4 public comment) and call the job "Deputy Director of Operations." The budget book says $72,500. Fix both files before this post runs, or the post contradicts the profile it links to.
-- Nov. 12 quotes: auto-captions, no speaker names (TroyDems/City_Council_Meetings/Troy_City_Council_GeneralServices_Sanitation_Budget_Nov12_2026_transcript.txt, ~lines 615 to 800; video https://www.youtube.com/watch?v=O_Skz2CCZo4). The speaker refers to "G." (Mahoney), so it's probably Donnelly. Draft says "the Administration." Name him only if the video confirms it.
-- "THE JOBS NOBODY VOTED ON" pattern section: source is TroyDems/Budgets/Salary_Review_2026-2027.md (Oct. 11-12, 2026). Pages: Deputy Comptroller p. 31, City Assessor p. 46, Personnel Officer p. 58, Deputy Director of General Services p. 66, Corporation Counsel and Deputy Corporation Counsel p. 54. The search covered Dec. 1, 2025 through Oct. 1, 2026. Resolution 54 and Ordinance 30 of 2026 appeared in no agenda or minutes, so they weren't checked.
-  GAP SINCE OCT. 1, CHECKED (Nov. 29): Clerk's minutes for Oct. 15 (Res. 103, budget receipt), Oct. 22 (Res. 102, landscape agreement; Local Law 3 override), Nov. 5 (Ords. 47 and 48, Res. 97 to 101), and Nov. 19 (Ord. 49, Res. 104 to 109). None sets a salary except Res. 108. Ordinances 47 and 49 are budget transfers (garage repairs; fire uniforms to training) and set no salaries. Resolution 108 (Nov. 19, 7-0) ratifies the UPSEU Administrative Unit agreement for 2024 to 2027: 3% (Jan. 1, 2024), 4% (July 1, 2025), 3% (Jan. 1, 2026), 3% (Jan. 1, 2027). It does NOT list the unit's full membership. It only removes City Engineer and Commissioner of Planning and adds Director of Engineering Operations and Director of Finance and Human Resources. Source: TroyDems/tools/agendas/2026-12-03_Regular_1915_packet.txt (~lines 600 to 800).
-  RESULT BY TITLE:
-  - City Assessor: REMOVED from the table. $83,926 x 1.03 x 1.04 x 1.03 = $92,599, the exact "paid now" rate, and $92,599 x 1.03 = $95,377, the exact 2027 rate. That's the UPSEU raises to the dollar, so the Assessor is almost certainly in the unit, and the Council ratified those raises Nov. 19. (Side note, not in the post: the budget showed $92,599 as current pay on Oct. 10, before ratification. Ask whether the raise was paid before the Council approved it, or whether the budget column just anticipated it.)
-  - Water Assistant Operations Manager (not in the post): $90,000 x 1.03 x 1.04 = $96,408, also exact. That answers the salary review's open question; it's a UPSEU title.
-  - Deputy Comptroller ($90,000 to $100,000): doesn't match. The UPSEU raises would give $99,300. A round $10,000 raise. Kept.
-  - Personnel Officer ($65,000 to $70,000): doesn't match ($71,717 under UPSEU). Resolution 118's Appendix A lists the title with salary "TBD," so it's a non-represented title the Council never priced. Kept.
-  - Deputy Director of General Services: a new title, not added to the unit by Resolution 108. Kept.
-  STILL OPEN: the unit's full title list is in the 2020 to 2023 UPSEU contract, which isn't in TroyDems. Ask Personnel or the Council for it to confirm the Deputy Comptroller isn't a unit title.
-  Keep the framing to "paid rates the Council never approved." Don't call the Deputy Comptroller, Assessor, or Personnel Officer friends or political hires. We have no evidence for that. McDermott is the only one with a documented family tie.
-- Secretary to the Deputy Mayor: the Finance Committee report says it was "added after adoption of the budget, now vacant." Same pattern as the Deputy Director. Confirm with the Clerk that the Council never voted to create it before saying so outright; the draft only uses the report's wording.
-- Raises: the Troy Record lists +$5,000 Director of Equity and Inclusion, +$7,000 Deputy City Clerk, +$2,660 City Clerk, +$7,000 Assistant Clerk, and says the Auditor too, with no Auditor amount. Get the Auditor figure from the release.
-- Dignity resolution: WiseVoter's "related coverage" list mentions a "dignity resolution amid walkout" (Nov. 24). Not read. Find out who walked out and when before adding anything about a walkout. The draft sticks to the resolution text and the minutes.
-- Nov. 5 transfer (Ord. 47) passed 7-0. The Council approved it. Frame as evidence of how much salary money sits unspent, not as a Council failure.
-- Mantello, Horton, and Steele quotes are from the Troy Record story as printed.
--->
 
 "Their taxes would ultimately go up on the other end if that wasn't part of it."
 
@@ -58,7 +18,7 @@ The same budget carries jobs and raises the Council never voted on. The Deputy M
 
 The Administration says the increase pays for lead treatment. Treatment chemicals cost $279,846 more in 2027. Troy customers will pay $594,585 more for water, and their sewer bills go up too. Carmella's budget message never mentioned the sewer increase.
 
-The Council holds its final public hearing on the budget tonight, Monday, November 30, at 6 p.m. in the City Council chambers. It votes Tuesday.
+The Council holds its final public hearing on the budget Monday, November 30, at 6 p.m. in the City Council chambers. It votes Tuesday, December 1.
 
 ---
 
@@ -230,7 +190,7 @@ If the Council doesn't act by Tuesday, the Mayor's budget takes effect as writte
 
 ---
 
-**Partisan angle:** A budget that hides its costs can hide its hires. Carmella moved part of the tax increase to the tap and counted empty jobs as savings. The Deputy Mayor's cousin is the hire we can see. We'll be in Council chambers tonight asking about the rest.
+**Partisan angle:** A budget that hides its costs can hide its hires. Carmella moved part of the tax increase to the tap and counted empty jobs as savings. The Deputy Mayor's cousin is the hire we can see. We'll be in Council chambers Monday night asking about the rest.
 
 ---
 
