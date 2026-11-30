@@ -1,15 +1,19 @@
 ---
 layout: anointed_profile
 title: "Sara McDermott"
-role: "Deputy Director of Operations"
+role: "Deputy Director of General Services"
 appointed: "2026"
 appointed_by: "Mayor Mantello"
 status: "Current"
 order: 2
-summary: "Holds a city job created specifically for her at $80,000 a year. No job description. No open application. No council confirmation. Her prior employment included gig work and delivery service."
+summary: "Holds a city job created for her in 2026 at $72,500 a year. No job description. No open application. No council vote. Her prior employment included gig work and delivery service."
 ---
 
-McDermott lost her position as Deputy Director of Human Resources at Rensselaer County after a falling out with the County Executive. Before Carmella created a city role for her, her employment included gig work and delivery service. The position of Deputy Director of Operations did not exist before McDermott needed one. It was created at $80,000 a year with no job description, no open application, and no council confirmation. A public commenter at the June 4, 2026 council meeting: "$80,000 of taxpayers money to pay someone to be the mayor's friend."
+McDermott lost her position as Deputy Director of Human Resources at Rensselaer County after a falling out with the County Executive. Before Carmella created a city role for her, her employment included gig work and delivery service.
+
+Her job, Deputy Director of General Services, did not exist in the 2026 budget the Council adopted. The Clerk's minutes list her as Deputy Commissioner of General Services. It pays $72,500 a year, and Carmella's 2027 budget raises it to $74,675. It was created with no job description, no open application, and no council vote. At the Council's November 12, 2026 budget hearing, the Administration said the job "was created after the 2026 budget" and that "the city council doesn't approve positions." In November 2026, the Council proposed eliminating it.
+
+A public commenter at the June 4, 2026 council meeting, who put the salary at $80,000, called it taxpayer money "to pay someone to be the mayor's friend."
 
 Outside her city role, McDermott runs the Troy Republican Committee's social media page. Public testimony confirmed she has posted content described as queerphobic and transphobic, intentionally misgendered a community member who testified before the council, and encouraged others to post with hate. A second resident testified she used private customer delivery information to make mean-spirited social media posts.
 
@@ -19,4 +23,4 @@ McDermott is the cousin of Deputy Mayor Seamus Donnelly and Maria DeBonis, who s
 
 ---
 
-*Sources: Troy City Council Regular Meeting, June 4, 2026 (public comment transcript); Troy City Council Finance Meeting, September 18, 2025 (transcript); [WAMC — cousin relationship confirmed](https://www.wamc.org/news/2025-08-08/troy-residents-still-seek-more-details-regarding-the-proposed-city-hall-relocation)*
+*Sources: Troy City Council Regular Meeting, June 4, 2026 (public comment transcript); Troy City Council Finance Meeting, September 18, 2025 (transcript); Troy City Council minutes, [June 29, 2026 Special Meeting](https://www.troyny.gov/AgendaCenter/ViewFile/Minutes/_06292026-1842) and [September 3, 2026 Regular Meeting](https://www.troyny.gov/AgendaCenter/ViewFile/Minutes/_09032026-1872); [City of Troy, 2027 Proposed Budget](https://www.troyny.gov/DocumentCenter/View/3789) (General Services Administration, p. 66); Troy City Council General Services budget hearing, November 12, 2026 ([video](https://www.youtube.com/watch?v=O_Skz2CCZo4)); [Troy Record, November 29, 2026](https://www.troyrecord.com/2026/11/29/troy-city-council-releases-proposed-changes-to-2027-budget/) (proposed elimination); [WAMC, cousin relationship confirmed](https://www.wamc.org/news/2025-08-08/troy-residents-still-seek-more-details-regarding-the-proposed-city-hall-relocation)*
