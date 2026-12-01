@@ -15,7 +15,7 @@ During contract negotiations, Donnelly spoke directly to city employees about th
 
 Donnelly previously organized Troy's Pride Night Out and presented himself as an LGBTQ community advocate. After the 2024 election, he posted congratulating Donald Trump. Collar City Pride relocated the annual festival out of Troy entirely. Founder Meagon Nolasco: "We feel so uncomfortable with the administration that we don't want to support those events." He will not apologize. Carmella backed him.
 
-Donnelly is the cousin of Sara McDermott, hired by Carmella at $80,000 for a position created with no job description and no open application, and Maria DeBonis, who served as City Clerk in Carmella's first year. All three were placed in city roles through Carmella's direction. All three spoke publicly in favor of the Proctor's Theatre relocation: the same deal Donnelly was structuring through the LDC.
+Donnelly is the cousin of Sara McDermott, hired by Carmella at $72,500 for a position created with no job description and no open application, and Maria DeBonis, who served as City Clerk in Carmella's first year. All three were placed in city roles through Carmella's direction. All three spoke publicly in favor of the Proctor's Theatre relocation: the same deal Donnelly was structuring through the LDC.
 
 ---
 

@@ -116,7 +116,7 @@ The council passed Good Cause Eviction 7-0. Carmella vetoed it thirteen days lat
 
 ### [March 2026 — ICE Cooperation: Council Acts, Mantello Stays Silent](/2026/03/01/ice-cooperation-mantello-stays-silent/)
 
-In September 2025, Carmella said Troy would "fully cooperate" with federal immigration enforcement. In March 2026, when the new council passed a resolution saying it wouldn't, she called it "solely the Council's political views." The woman who testified against the earlier resolution got a new city job at $80,000 a year.
+In September 2025, Carmella said Troy would "fully cooperate" with federal immigration enforcement. In March 2026, when the new council passed a resolution saying it wouldn't, she called it "solely the Council's political views." The woman who testified against the earlier resolution got a new city job at $72,500 a year.
 
 ---
 

@@ -31,7 +31,7 @@ The new council's action was not the first attempt. On September 18, 2025, the R
 
 Among those who came to speak against Resolution 98 was Sara McDermott, then serving as Legislative Aide to the Republican-majority council. She went through the resolution's findings one by one, called ICE operations "intelligence-driven and focused on criminal aliens and immigration fugitives," and closed: "Let's stop the political fear and get back to focusing on Troy."
 
-The resolution failed. In 2026, Carmella created a new city position for McDermott, Deputy Director of Operations, at $80,000 per year.
+The resolution failed. In 2026, Carmella created a new city position for McDermott. The 2027 budget lists it as Deputy Director of General Services, at $72,500 a year. *(Corrected December 1, 2026: this post originally gave the title as Deputy Director of Operations and the salary as $80,000, figures from public comment.)*
 
 ---
 
