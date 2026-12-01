@@ -12,6 +12,12 @@ Mayor Carmella Mantello (R) has served as Troy's mayor since January 2024. She p
 
 ## 2026
 
+### [December 1, 2026 — Some Might Say Nepotism](/2026/12/01/some-might-say-nepotism/)
+
+The night before the 2027 budget vote, Deputy Mayor Seamus Donnelly defended his cousin's city job on Facebook: "Some might say nepotism, I say I'm so proud." The Council proposes to cut the job, Deputy Director of General Services, which was never in a budget the Council adopted. The Administration paid for it out of a Deputy City Engineer's salary, a move the General Services Committee report says was made "to circumvent the Council's approval." Donnelly and the Troy Republican Committee say the Council is cutting the Mayor's staff while raising its own. The Council's three Clerk's office raises add $17,404, at most 18.8%. In December 2025, the Deputy Mayor's pay went up 18.5%, to $118,450.
+
+---
+
 ### [November 29, 2026 — The Tax Increase Hiding in Your Water Bill](/2026/11/29/tax-increase-hiding-in-your-water-bill/)
 
 Carmella advertises her 2027 tax increase as 3.4%. The rest is on the water bill. The rate ordinance before the Council raises both water and sewer rates, and her Comptroller puts the cost at about $13.91 a quarter for a family of four. Her budget message mentioned only the water increase, at $5.43. The Water and Sewer Funds would send the General Fund $5.36 million, $1.59 million more than this year. Deputy Mayor Seamus Donnelly told the Council that without that money, the city faces "an increase of taxes or a $2.4 million reduction in services." The same budget pays three appointed employees at rates the Council never approved. One is a Deputy Director of General Services job created without a Council vote. The Clerk's minutes list the Deputy Mayor's cousin, Sara McDermott, in that post.
