@@ -12,6 +12,12 @@ Mayor Carmella Mantello (R) has served as Troy's mayor since January 2024. She p
 
 ## 2026
 
+### [December 2, 2026 — I Chair the Republican Committee](/2026/12/02/i-chair-the-republican-committee/)
+
+At the November 30 budget hearing, Sara McDermott, the deputy in General Services, told the Council, "I chair the Republican committee." Troy's Code of Ethics says "No political party officer shall be employed by the City of Troy" unless the person resigns the party office first and the appointing authority files the offer and the resignation with the City Clerk. A resident read the rule into the record that night. The next day, a former Republican Council member said McDermott is not chair of the Troy Republican Committee. McDermott never said which committee she chairs. The Council's 2027 budget, adopted 7-0, eliminates her job.
+
+---
+
 ### [December 1, 2026 — Some Might Say Nepotism](/2026/12/01/some-might-say-nepotism/)
 
 The night before the 2027 budget vote, Deputy Mayor Seamus Donnelly defended his cousin's city job on Facebook: "Some might say nepotism, I say I'm so proud." The Council proposes to cut the job, Deputy Director of General Services, which was never in a budget the Council adopted. The Administration paid for it out of a Deputy City Engineer's salary, a move the General Services Committee report says was made "to circumvent the Council's approval." Donnelly and the Troy Republican Committee say the Council is cutting the Mayor's staff while raising its own. The Council's three Clerk's office raises add $17,404, at most 18.8%. In December 2025, the Deputy Mayor's pay went up 18.5%, to $118,450.
