@@ -12,6 +12,12 @@ Mayor Carmella Mantello (R) has served as Troy's mayor since January 2024. She p
 
 ## 2026
 
+### [December 2, 2026 — The Mayor Won't Staff General Services](/2026/12/02/the-mayor-wont-staff-general-services/)
+
+After the Council adopted the 2027 budget 7-0, Carmella posted that it cut "the boots on the ground employee overseeing our temporary dog shelter." That employee is the Deputy Director of General Services, a job created without a Council vote, in a department with 24 empty jobs. Carmella's own budget message orders a hiring pause. The shelter has run since 2024, two years before the job existed, and the Council offered to fund a position for it. The Administration calls the cut politics. In 2020, as Council President, Carmella called McDermott "our person."
+
+---
+
 ### [December 2, 2026 — I Chair the Republican Committee](/2026/12/02/i-chair-the-republican-committee/)
 
 At the November 30 budget hearing, Sara McDermott, the deputy in General Services, told the Council, "I chair the Republican committee." Troy's Code of Ethics says "No political party officer shall be employed by the City of Troy" unless the person resigns the party office first and the appointing authority files the offer and the resignation with the City Clerk. A resident read the rule into the record that night. The next day, a former Republican Council member said McDermott is not chair of the Troy Republican Committee. McDermott never said which committee she chairs. The Council's 2027 budget, adopted 7-0, eliminates her job.
