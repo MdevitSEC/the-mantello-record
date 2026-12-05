@@ -6,10 +6,10 @@ appointed: "2026"
 appointed_by: "Mayor Mantello"
 status: "Current"
 order: 2
-summary: "Holds a city job created for her in 2026 at $72,500 a year. No job description. No open application. No council vote. She came to it straight from the Rensselaer County payroll."
+summary: "Holds a city job created for her in 2026 at $72,500 a year. No job description. No open application. No council vote."
 ---
 
-McDermott was a Rensselaer County employee before she took the city job. State retirement system payroll records show county pay for her every year from 2021 through 2026: $66,766 in 2025 and $73,053 in 2026. The same records show no gap between the county payroll and the city job.
+McDermott was a Rensselaer County employee before she took the city job. State retirement system payroll records show county pay for her every year from 2021 through 2026: $66,766 in 2025 and $73,053 in 2026.
 
 Her job, Deputy Director of General Services, did not exist in the 2026 budget the Council adopted. The Clerk's minutes list her as Deputy Commissioner of General Services. It pays $72,500 a year, and Carmella's 2027 budget raises it to $74,675. It was created with no job description, no open application, and no council vote. At the Council's November 12, 2026 budget hearing, the Administration said the job "was created after the 2026 budget" and that "the city council doesn't approve positions." In November 2026, the Council proposed eliminating it.
 
