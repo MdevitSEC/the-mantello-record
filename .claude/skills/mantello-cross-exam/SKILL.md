@@ -50,7 +50,7 @@ In this order:
    The landing line is a fact, not a verdict ("Six votes. The last came two weeks before her post." not "She is lying."). Never grant their premise before answering it: no "To be fair, the shelter matters, but..." ahead of the record.
 5. **Their own words on politics or conflicts, set next to the code section** (Troy City Code with section number, not "the charter" unless it really is the Charter).
 6. **Their side's other claims**, briefly.
-7. **Optional table** ("If you heard them say / This is what they mean"): only lines that are not already in the body. Every right-hand cell is a documented fact.
+7. **Optional table** ("If you heard them say / This is what they mean"): only lines that are not already in the body. This is the one place for interpretation: the right-hand cell says what their phrase means in practice ("The Mayor can invent a job, hand it to whoever she wants, and send you the bill."). The interpretation must rest on facts documented in the post, add no new facts, and keep to the other rules (no adjectives about people, no invented motives, no "illegal" without a citation). A cell that asserts a new fact needs a source like any other line.
 8. **Fairness section**: concede what is true, in plain terms, with the source. If the other side is right about something, say so first in that section.
 9. **What to ask**: three or four questions a reader or reporter can put to the Administration. Each one answerable with a document.
 10. **Closer**: two to four short lines, all fact, ending on a fact.

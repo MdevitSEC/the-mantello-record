@@ -54,7 +54,7 @@ Check:
 - [ ] **Never grant their premise** before answering ("Sure, X, but...", "To be fair..." ahead of the record).
 - [ ] **Claims run loudest first.**
 - [ ] **Their words on politics or conflicts** sit next to the code section.
-- [ ] **Optional table** only has lines not already in the body.
+- [ ] **Optional table** only has lines not already in the body. Right-hand cells may interpret what their phrase means in practice; do not flag interpretation itself. Flag a cell only if it rests on a fact not documented in the post, invents a motive, or uses an adjective about a person.
 - [ ] **Fairness section** exists and concedes something true, with its source.
 - [ ] **What to ask**: three or four questions, each answerable with a document.
 - [ ] **Closer** is short, all fact, ends on a fact.
